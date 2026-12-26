@@ -3,6 +3,8 @@
 A five button pixel-art rhythm game that charts your own songs. **Play it: https://skellatora-jpg.github.io/dropkick-disco/**
 
 - **Keys:** Left, Down, Up, Right and Space. Esc pauses. Guitars and gamepads work too.
+- **Buttons:** Chill uses 3, Groove 4, Frenzy all 5. Map any key, pad or guitar under *Options*, *Keys and controllers*.
+- **Dropkick Power:** fill the meter halfway, then press Shift (phone: flick up; guitar: tilt) for double score.
 - **Phones and tablets:** five big touch buttons sit under the picture, Space in the middle. Turn it sideways.
 - **Hold notes:** keep the button down until the tail ends. Two notes side by side: press both.
 - **Chart maker:** pick a song, then *Song..* and *Make a chart*. Tap along to record, or place notes by hand.
@@ -10,6 +12,9 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser. If a file has no cover, the game looks one up by artist and title on MusicBrainz and the Cover Art Archive; turn that off in Options.
 - **Modes:** solo (a new level every few bars, 120 of them), classic (one fretboard for the whole song, with a live stage show), endless, and two player tug of war.
 - **Pick a mode** at the top of the song list, or press Tab.
+- **Boss duels** in Classic: watch the riff, then play it back.
+- **Remix cards, a sticker book and a shop** (outfits, fretboards, note shapes, hit effects, stages). Coins are earned by playing; nothing costs money.
+- **An announcer**, who stutters when she's impressed. Turn her off in Options.
 - **Options:** classic note speed, and note sounds if you like a click on every note.
 
 Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song downloads when you pick it.
@@ -33,6 +38,9 @@ Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song d
 Volume matched, and "Politicold" shortened. Several of these are for non-commercial use only, so the game stays free with no ads or sales while they are in it. No artist here has endorsed it. "The Slip" cover is by Nine Inch Nails under the same licence. Covers for In Tune, Dog Star, Runaway, A Happy Car Is a Stolen Car and Louis XIV came inside the artists' own files.
 
 ## Credits
+
+- Plug Me In, Afterglow, Concrete Heartbeat, Feed the Machine, Quarter Past Nine, Stamp It Out, Head First Feet Later, Boots of Thunder, Ten Past Two, Cold Start: made for this game with ElevenLabs Music. Announcer voice: ElevenLabs (Izumi).
+- Opening logo: Inkdrop.
 
 - [Ascend](https://opengameart.org/content/free-rhythm-game-music-pack-1), [Glory Days](https://opengameart.org/content/free-rhythm-game-music-pack-1), [Stomper](https://opengameart.org/content/free-rhythm-game-music-pack-2) by Tricks & Traps. CC0.
 - [Let's Go, Olive Boy!](https://opengameart.org/content/7-pop-punk-chiptune-tracks), [Now This Is A Waterpark!](https://opengameart.org/content/7-pop-punk-chiptune-tracks), [You Look Poggers Tonight](https://opengameart.org/content/7-pop-punk-chiptune-tracks) by 3xBlast. CC0.
