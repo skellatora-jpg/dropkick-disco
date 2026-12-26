@@ -9,7 +9,8 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Sharing:** *Share song + chart* saves one file that friends can import. Only share songs you have the right to share.
 - **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser. If a file has no cover, the game looks one up by artist and title on MusicBrainz and the Cover Art Archive; turn that off in Options.
 - **Modes:** solo (a new level every few bars, 120 of them), classic (one fretboard for the whole song, with a live stage show), endless, and two player tug of war.
-- **Options:** classic note speed, and hit sounds if you like a click on every note.
+- **Pick a mode** at the top of the song list, or press Tab.
+- **Options:** classic note speed, and note sounds if you like a click on every note.
 
 Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song downloads when you pick it.
 
