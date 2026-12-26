@@ -7,7 +7,7 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Hold notes:** keep the button down until the tail ends. Two notes side by side: press both.
 - **Chart maker:** pick a song, then *Song..* and *Make a chart*. Tap along to record, or place notes by hand.
 - **Sharing:** *Share song + chart* saves one file that friends can import. Only share songs you have the right to share.
-- **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser.
+- **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser. If a file has no cover, the game looks one up by artist and title on MusicBrainz and the Cover Art Archive; turn that off in Options.
 - **Modes:** solo, endless, and two player tug of war.
 
 Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song downloads when you pick it.
@@ -29,5 +29,6 @@ Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song d
 - [Spaghetti Western](https://opengameart.org/content/spaghetti-western) by Spring Spring. CC0.
 - [Funky House](https://opengameart.org/content/funky-house) by Of Far Different Nature. CC0.
 - "Coin Op" and "Red Candle" were made for this game.
+- Covers: "Cutting Edge Music" and "Different Reality" by Tricks & Traps (CC0); "BASSIC", "Power Pop!" and "ChipTunes" by HoliznaCC0 (CC0, freemusicarchive.org); "Babe, You Look Poggers Tonight!" by 3xBlast (CC BY-NC 4.0, non-commercial use only); "Achilles" and "Shortcuts" by Zane Little Music (CC BY, soundcloud.com/zane-little). All cropped and resized. Other built-in covers were drawn for this game. Covers for your own songs come from the file, or from musicbrainz.org and coverartarchive.org.
 - Dance motion: CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu (created with funding from NSF EIA-0196217).
 - Dancer and boss art generated with ElevenLabs (Recraft). Fonts: SIL Open Font License. Made with [Godot Engine](https://godotengine.org/license).
