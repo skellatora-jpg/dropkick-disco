@@ -12,6 +12,7 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser. If a file has no cover, the game looks one up by artist and title on MusicBrainz and the Cover Art Archive; turn that off in Options.
 - **Modes:** solo (a new level every few bars, 132 of them), classic (one fretboard for the whole song, with a live stage show), endless, and two player tug of war.
 - **Pick a mode** at the top of the song list, or press Tab.
+- **Boss fights** in Solo: a half-minute tug of war against one of eight bosses, each with a trick of his own.
 - **Boss duels** in Classic: watch the riff, then play it back.
 - **Remix cards, a sticker book and a shop** (outfits, fretboards, note shapes, hit effects, stages). Coins are earned by playing; nothing costs money.
 - **An announcer**, who stutters when she's impressed. Turn her off in Options.
