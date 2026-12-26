@@ -17,9 +17,9 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **An announcer**, who stutters when she's impressed. Turn her off in Options.
 - **Options:** classic note speed, and note sounds if you like a click on every note.
 
-Best in Chrome, Edge or Firefox. The first load is about 40 MB, then each song downloads when you pick it.
+Best in Chrome, Edge or Firefox. The first load is about 30 MB, then each song downloads when you pick it.
 
-## Songs with vocals
+## Songs
 
 - **Discipline**, **Echoplex** by Nine Inch Nails. [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/), from [here](https://archive.org/details/nine_inch_nails_the_slip).
 - **Code Monkey**, **Re: Your Brains**, **Ikea**, **Creepy Doll** by Jonathan Coulton. [CC BY-NC 3.0 US](https://creativecommons.org/licenses/by-nc/3.0/us/), from [here](https://archive.org/details/JocoLooksBack).
@@ -39,24 +39,9 @@ Volume matched, and "Politicold" shortened. Several of these are for non-commerc
 
 ## Credits
 
-- Plug Me In, Afterglow, Concrete Heartbeat, Feed the Machine, Quarter Past Nine, Stamp It Out, Head First Feet Later, Boots of Thunder, Ten Past Two, Cold Start: made for this game with ElevenLabs Music. Announcer voice: ElevenLabs (Izumi).
+- Plug Me In, Afterglow, Concrete Heartbeat, Feed the Machine, Quarter Past Nine, Stamp It Out, Head First Feet Later, Boots of Thunder, Ten Past Two: made for this game with ElevenLabs Music. Announcer voice: ElevenLabs (Izumi).
 - Opening logo: Inkdrop.
 
-- [Ascend](https://opengameart.org/content/free-rhythm-game-music-pack-1), [Glory Days](https://opengameart.org/content/free-rhythm-game-music-pack-1), [Stomper](https://opengameart.org/content/free-rhythm-game-music-pack-2) by Tricks & Traps. CC0.
-- [Let's Go, Olive Boy!](https://opengameart.org/content/7-pop-punk-chiptune-tracks), [Now This Is A Waterpark!](https://opengameart.org/content/7-pop-punk-chiptune-tracks), [You Look Poggers Tonight](https://opengameart.org/content/7-pop-punk-chiptune-tracks) by 3xBlast. CC0.
-- [Make Funk](https://opengameart.org/content/funk-collection), [Day Dreams](https://opengameart.org/content/retro-wave-collection), [Sunny Afternoon](https://opengameart.org/content/happy-chiptunes-collection) by HoliznaCC0. CC0.
-- [Boogie/Woogie](https://opengameart.org/content/funky-disco-beats-to-boogiewoogie-to), [Technomania101](https://opengameart.org/content/technomania101-2000s-europop-electronic-dance-music), [OMW To Beat The Big Bad](https://opengameart.org/content/omw-to-beat-the-big-bad) by Fupi. CC0.
-- [Raspberry Jam](https://opengameart.org/content/raspberry-jam) by congusbongus. CC0.
-- [Electro Swing Type](https://opengameart.org/content/electro-swing-type) by G_P. CC0.
-- [Fever Stadium](https://opengameart.org/content/fever-stadium) by MintoDog. CC0.
-- [Black Diamond](https://opengameart.org/content/black-diamond) by Joth. CC0.
-- [Achilles](https://opengameart.org/content/achilles), [Shortcuts](https://opengameart.org/content/shortcuts), [Midnight Cruiser](https://opengameart.org/content/midnight-cruiser) by Zane Little Music. CC0.
-- [Lark](https://opengameart.org/content/lark) by Kistol. CC0.
-- [Fast Cheerful Punk](https://opengameart.org/content/fast-cheerful-punk-rock-lo-fi) by annandistance. CC0.
-- [Reggae](https://opengameart.org/content/reggae) by Pro Sensory. CC0.
-- [Spaghetti Western](https://opengameart.org/content/spaghetti-western) by Spring Spring. CC0.
-- [Funky House](https://opengameart.org/content/funky-house) by Of Far Different Nature. CC0.
-- "Coin Op" and "Red Candle" were made for this game.
-- Covers: "Cutting Edge Music" and "Different Reality" by Tricks & Traps (CC0); "BASSIC", "Power Pop!" and "ChipTunes" by HoliznaCC0 (CC0, freemusicarchive.org); "Babe, You Look Poggers Tonight!" by 3xBlast (CC BY-NC 4.0, non-commercial use only); "Achilles" and "Shortcuts" by Zane Little Music (CC BY, soundcloud.com/zane-little). All cropped and resized. Other built-in covers were drawn for this game. Covers for your own songs come from the file, or from musicbrainz.org and coverartarchive.org.
+- Other built-in covers were drawn for this game. Covers for your own songs come from the file, or from MusicBrainz and the Cover Art Archive.
 - Dance motion: CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu (created with funding from NSF EIA-0196217).
 - Dancer and boss art generated with ElevenLabs (Recraft). Fonts: SIL Open Font License. Made with [Godot Engine](https://godotengine.org/license).
