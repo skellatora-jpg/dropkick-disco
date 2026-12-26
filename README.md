@@ -10,7 +10,7 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Chart maker:** pick a song, then *Song..* and *Make a chart*. Tap along to record, or place notes by hand.
 - **Sharing:** *Share song + chart* saves one file that friends can import. Only share songs you have the right to share.
 - **Your songs:** choose *Import songs*, or drop MP3, OGG or WAV files on the page. They stay in your browser. If a file has no cover, the game looks one up by artist and title on MusicBrainz and the Cover Art Archive; turn that off in Options.
-- **Modes:** solo (a new level every few bars, 120 of them), classic (one fretboard for the whole song, with a live stage show), endless, and two player tug of war.
+- **Modes:** solo (a new level every few bars, 127 of them), classic (one fretboard for the whole song, with a live stage show), endless, and two player tug of war.
 - **Pick a mode** at the top of the song list, or press Tab.
 - **Boss duels** in Classic: watch the riff, then play it back.
 - **Remix cards, a sticker book and a shop** (outfits, fretboards, note shapes, hit effects, stages). Coins are earned by playing; nothing costs money.
