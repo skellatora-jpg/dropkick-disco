@@ -14,7 +14,7 @@ A five button pixel-art rhythm game that charts your own songs. **Play it: https
 - **Pick a mode** at the top of the song list, or press Tab.
 - **Boss fights** in Solo: a half-minute tug of war against one of eight bosses, each with a trick of his own.
 - **Boss duels** in Classic: watch the riff, then play it back.
-- **Remix cards, a sticker book and a shop** (outfits, fretboards, note shapes, hit effects, stages). Coins are earned by playing; nothing costs money.
+- **Remix cards, a sticker book and a shop** (outfits, 20 painted fretboards, note shapes, 15 animated hit effects, 17 stages each with its own equaliser). Coins are earned by playing; nothing costs money.
 - **An announcer**, who stutters when she's impressed. Turn her off in Options.
 - **Options:** classic note speed, and note sounds if you like a click on every note.
 
